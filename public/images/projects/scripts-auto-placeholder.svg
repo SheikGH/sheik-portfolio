@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img">
+  <rect width="800" height="480" fill="#0f1a2d"/>
+  <rect x="110" y="90" width="580" height="280" rx="18" fill="#172844" stroke="#3b82f6" stroke-opacity="0.35"/>
+  <text x="150" y="160" fill="#86efac" font-family="Consolas, monospace" font-size="22">dotnet new clean-arch</text>
+  <text x="150" y="210" fill="#93c5fd" font-family="Consolas, monospace" font-size="20">&gt; generating Domain...</text>
+  <text x="150" y="250" fill="#93c5fd" font-family="Consolas, monospace" font-size="20">&gt; generating Application...</text>
+  <text x="150" y="290" fill="#93c5fd" font-family="Consolas, monospace" font-size="20">&gt; generating Infrastructure...</text>
+  <text x="400" y="420" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="20">Scripts_Auto_DotNetCore</text>
+</svg>

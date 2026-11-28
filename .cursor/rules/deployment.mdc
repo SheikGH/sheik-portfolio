@@ -1,0 +1,15 @@
+---
+description: Cloudflare Pages and GitHub deployment rules
+alwaysApply: true
+---
+
+# Deployment
+
+- Build command: `npx next build` (or `npm run build`).
+- Output directory: `out`.
+- Cloudflare preset: Next.js (Static HTML Export).
+- Production branch: `main`.
+- Images: `images.unoptimized: true` for static export.
+- `trailingSlash: true` for Cloudflare-friendly paths.
+- Never require paid services or API keys for the core portfolio to build or run.
+- Document deployment steps for beginners in README (Phase 8).

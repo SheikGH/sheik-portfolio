@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1c33"/>
+      <stop offset="100%" stop-color="#1a2f55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#g)"/>
+  <rect x="72" y="80" width="280" height="180" rx="16" fill="#243b63" stroke="#3b82f6" stroke-opacity="0.45"/>
+  <rect x="392" y="80" width="336" height="80" rx="12" fill="#243b63"/>
+  <rect x="392" y="180" width="336" height="80" rx="12" fill="#243b63"/>
+  <rect x="72" y="292" width="656" height="96" rx="14" fill="#1f3358" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <text x="96" y="176" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600">Estbyaan</text>
+  <text x="96" y="348" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="18">Enterprise Survey Platform</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img">
+  <rect width="800" height="480" fill="#101b30"/>
+  <rect x="80" y="100" width="300" height="250" rx="16" fill="#1a2d4d"/>
+  <rect x="420" y="100" width="300" height="250" rx="16" fill="#1a2d4d"/>
+  <text x="230" y="230" text-anchor="middle" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="24">Web API</text>
+  <text x="570" y="230" text-anchor="middle" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="24">React</text>
+  <text x="400" y="420" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="20">Student Management System</text>
+</svg>

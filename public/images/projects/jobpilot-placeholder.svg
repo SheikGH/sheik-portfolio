@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img">
+  <rect width="800" height="480" fill="#111f36"/>
+  <rect x="90" y="100" width="200" height="260" rx="16" fill="#1c3154"/>
+  <rect x="320" y="100" width="390" height="70" rx="12" fill="#243b63"/>
+  <rect x="320" y="190" width="390" height="70" rx="12" fill="#243b63"/>
+  <rect x="320" y="280" width="390" height="70" rx="12" fill="#243b63"/>
+  <text x="400" y="430" text-anchor="middle" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="22">JobPilot AI · Planned</text>
+</svg>
