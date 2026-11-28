@@ -48,3 +48,9 @@ next-env.d.ts
 .idea/
 .vscode/*
 !.vscode/extensions.json
+
+# Cursor project rules / agent config (local only)
+.cursor/
+
+# Local documentation (not deployed)
+docs/
