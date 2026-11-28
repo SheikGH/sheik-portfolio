@@ -8,7 +8,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = buildPageMetadata({
   title: "Experience",
   description:
-    "Professional experience timeline for Sheik Abdul Khadar across Core42, Ministry of Defence, Sharjah RTA, TCS, and Infosys.",
+    "Professional experience timeline for Sheik Abdul Khadar across Core42, Ministry of Defense, Sharjah RTA, TechiesOn, Infosys, and TCS.",
   path: "/experience/",
 });
 
@@ -18,12 +18,12 @@ export default function ExperiencePage() {
       <PageIntro
         eyebrow="Experience"
         title="Career journey across UAE and India"
-        description="Configurable employment history for Core42, Ministry of Defence, Sharjah RTA, TCS and Infosys. Unverified dates and roles are shown as TBD — never invented."
+        description="Employment history synced from CV: Core42 – DGE, Ministry of Defense, Sharjah RTA, TechiesOn LLC, Infosys and TCS — newest roles first."
       />
       <Section
         id="timeline"
         title="Employment timeline"
-        description="Newest roles first. Update entries in src/data/experience.ts as details are confirmed."
+        description="Verified roles and dates from CV. MoD project details stay high-level and non-confidential."
       >
         <ExperienceTimeline />
       </Section>

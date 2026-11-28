@@ -4,6 +4,7 @@ import type { Project } from "@/types/project";
  * Project content model for listing + detail pages.
  * Planned/learning items must not be presented as completed production work.
  * Only include githubUrl/demoUrl values that are real and public.
+ * MoD project details stay high-level and non-confidential.
  */
 export const projects: Project[] = [
   {
@@ -11,20 +12,23 @@ export const projects: Project[] = [
     slug: "estbyaan-enterprise-survey-platform",
     title: "Estbyaan – Enterprise Survey Platform",
     shortDescription:
-      "Enterprise survey platform spanning survey design, back office, process management and field data collection.",
+      "Government enterprise survey back-office platform with low-code survey design, configurable workflows and practical AI.",
     description:
-      "Professional project at Core42 – DGE delivering a government enterprise survey platform. Focus areas include API architecture, Clean Architecture/CQRS microservices patterns, and carefully scoped AI integration initiatives.",
+      "Professional project at Core42 – DGE delivering the Estbyaan Survey Backoffice Platform with a five-member team. Covers Survey Builder, Back Office and Process Manager with Clean Architecture/CQRS, Oracle-backed services and AI capabilities for document extraction and survey generation assistance.",
     category: "Enterprise Applications",
     status: "professional",
     statusLabel: "Professional / current employer project",
     technologies: [
-      "Angular",
-      "ASP.NET Core",
+      "Angular 21",
+      "ASP.NET Core 10",
       "Oracle",
-      "Microservices",
       "Clean Architecture",
       "CQRS",
-      "API Gateway",
+      "JWT",
+      "CI/CD",
+      "AI document reader",
+      "AI chatbot",
+      "NLP",
     ],
     modules: [
       "Survey Builder",
@@ -33,23 +37,93 @@ export const projects: Project[] = [
       "Field Data Collection",
     ],
     responsibilities: [
-      "Enterprise application development",
-      "API architecture",
-      "Frontend and backend integration",
-      "Technical design",
-      "Workflow implementation",
-      "AI integration initiatives",
+      "End-to-end ownership across Survey Builder, Back Office and Process Manager",
+      "Low-code survey designer for business-user authoring",
+      "Configurable Approve / Return / Reject workflows without a third-party BPM for every change",
+      "Sample allocation, role assignment, IAM administration and audit trails",
+      "AI document and identity-data extraction from images, PDFs and Excel",
+      "Generative AI survey-building assistance into structured survey JSON",
     ],
     features: [
-      "Survey authoring and lifecycle management",
-      "Back-office operations",
-      "Process orchestration",
-      "Field data collection workflows",
-      "AI initiatives: document extraction, survey chatbot, NLP, data interpretation (initiative/development status)",
+      "Low-code survey authoring and lifecycle management",
+      "Configurable multi-stage business-process workflows",
+      "Back-office operations, sample allocation and communications support",
+      "AI document intelligence for reduced manual data entry",
+      "Survey chatbot / generative survey JSON from mixed inputs",
+      "Reported 60–70% reduction in survey delivery effort via low-code automation",
     ],
     featured: true,
     thumbnailSrc: "/images/projects/estbyaan-placeholder.svg",
     thumbnailAlt: "Abstract placeholder for Estbyaan enterprise survey platform",
+  },
+  {
+    id: "tajeed",
+    slug: "tajeed-enterprise-platform",
+    title: "Tajeed",
+    shortDescription:
+      "Ministry of Defense enterprise application delivered with Angular, ASP.NET Core and SQL Server under technical leadership.",
+    description:
+      "Professional project associated with the Ministry of Defense engagement. High-level public description only: full-stack delivery with offshore leadership, modular architecture and secure REST APIs. No confidential defence internals are published.",
+    category: "Enterprise Applications",
+    status: "professional",
+    statusLabel: "Professional / previous employer project",
+    technologies: [
+      "Angular 19",
+      "ASP.NET Core 8",
+      "Microservices",
+      "SQL Server 2022",
+      "REST APIs",
+    ],
+    responsibilities: [
+      "Full Stack Developer with Lead for an approximately 8-member team context",
+      "Modular enterprise solution and microservices-oriented design",
+      "Secure REST API and CRUD delivery with authentication and validation controls",
+      "Coding governance, sprint discipline and delivery quality",
+    ],
+    features: [
+      "Enterprise full-stack delivery on Angular 19 and ASP.NET Core 8",
+      "SQL Server 2022 data platform",
+      "Microservices-oriented modular architecture",
+      "Reported performance and API delivery outcomes attributed at employer level where applicable",
+    ],
+    featured: true,
+    thumbnailSrc: "/images/projects/tajeed-placeholder.svg",
+    thumbnailAlt: "Abstract placeholder for Tajeed enterprise platform",
+  },
+  {
+    id: "rawaje",
+    slug: "rawaje-web-platform",
+    title: "Rawaje",
+    shortDescription:
+      "Ministry of Defense web platform using Next.js, React, Node.js and mixed SQL/NoSQL data stores.",
+    description:
+      "Professional project associated with the Ministry of Defense engagement. High-level public description only: modern web stack delivery with leadership support. No confidential defence internals are published.",
+    category: "Enterprise Applications",
+    status: "professional",
+    statusLabel: "Professional / previous employer project",
+    technologies: [
+      "Next.js 16",
+      "React 19",
+      "Node.js",
+      "Express.js",
+      "SQL Server 2022",
+      "MongoDB",
+    ],
+    responsibilities: [
+      "Full Stack Developer with Lead for an approximately 4-member team context",
+      "Frontend/backend integration across Next.js and Node.js services",
+      "Relational and document data integration patterns",
+      "Delivery coordination alongside architecture and quality practices",
+    ],
+    features: [
+      "Modern React/Next.js application surface",
+      "Node.js / Express service layer",
+      "SQL Server and MongoDB data stores",
+      "Enterprise delivery under MoD engagement (non-confidential summary only)",
+    ],
+    featured: true,
+    thumbnailSrc: "/images/projects/rawaje-placeholder.svg",
+    thumbnailAlt: "Abstract placeholder for Rawaje web platform",
   },
   {
     id: "ai-chatbot-ecommerce",

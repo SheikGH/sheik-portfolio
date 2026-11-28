@@ -88,6 +88,30 @@ export const skills: SkillItem[] = [
     description: "Separating read and write models for clarity and scale.",
     categoryId: "backend",
   },
+  {
+    id: "nodejs",
+    name: "Node.js",
+    description: "JavaScript runtime for APIs and backend services.",
+    categoryId: "backend",
+  },
+  {
+    id: "express",
+    name: "Express.js",
+    description: "Lightweight Node.js API and middleware frameworks.",
+    categoryId: "backend",
+  },
+  {
+    id: "dapper",
+    name: "Dapper",
+    description: "High-performance micro-ORM for .NET data access.",
+    categoryId: "backend",
+  },
+  {
+    id: "python",
+    name: "Python",
+    description: "Scripting and supporting services used alongside .NET delivery.",
+    categoryId: "backend",
+  },
 
   // Frontend
   {
@@ -145,6 +169,18 @@ export const skills: SkillItem[] = [
     id: "bootstrap",
     name: "Bootstrap",
     description: "Rapid UI scaffolding for enterprise screens.",
+    categoryId: "frontend",
+  },
+  {
+    id: "redux",
+    name: "Redux",
+    description: "Predictable state management for React applications.",
+    categoryId: "frontend",
+  },
+  {
+    id: "scss",
+    name: "SCSS",
+    description: "Structured styling with variables, nesting and reuse.",
     categoryId: "frontend",
   },
 
@@ -240,6 +276,18 @@ export const skills: SkillItem[] = [
     description: "Improving query plans and reducing latency.",
     categoryId: "database",
   },
+  {
+    id: "postgresql",
+    name: "PostgreSQL",
+    description: "Relational database used in public-sector and web platforms.",
+    categoryId: "database",
+  },
+  {
+    id: "mongodb",
+    name: "MongoDB",
+    description: "Document store for flexible application data models.",
+    categoryId: "database",
+  },
 
   // AI
   {
@@ -265,13 +313,20 @@ export const skills: SkillItem[] = [
   {
     id: "nlp",
     name: "NLP fundamentals",
-    description: "Language understanding concepts for chatbot features.",
+    description: "Language understanding concepts, including Arabic-English transcription support.",
     categoryId: "ai",
+  },
+  {
+    id: "doc-intelligence",
+    name: "AI Document Intelligence",
+    description: "Extracting structured data from images, PDFs and Excel for enterprise workflows.",
+    categoryId: "ai",
+    featured: true,
   },
   {
     id: "chatbot",
     name: "AI Chatbot Integration",
-    description: "Embedding assistants into enterprise workflows.",
+    description: "Embedding assistants into enterprise workflows and survey tooling.",
     categoryId: "ai",
     featured: true,
   },
@@ -335,9 +390,21 @@ export const skills: SkillItem[] = [
     categoryId: "devops",
   },
   {
+    id: "azure-exposure",
+    name: "Azure exposure",
+    description: "Cloud platform familiarity for enterprise delivery contexts.",
+    categoryId: "devops",
+  },
+  {
     id: "openshift",
     name: "OpenShift exposure",
     description: "Familiarity with enterprise container platforms.",
+    categoryId: "devops",
+  },
+  {
+    id: "kafka-exposure",
+    name: "Kafka / RabbitMQ exposure",
+    description: "Messaging platform familiarity for distributed application flows.",
     categoryId: "devops",
   },
   {

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 
 type FadeInProps = {
   children: ReactNode;
@@ -10,12 +10,19 @@ type FadeInProps = {
 };
 
 /**
- * Subtle entrance motion. Disabled when prefers-reduced-motion is set.
+ * Subtle entrance motion after mount to avoid SSR/client hydration mismatches.
+ * Skips animation when prefers-reduced-motion is enabled.
  */
 export function FadeIn({ children, className, delay = 0 }: FadeInProps) {
+  const [mounted, setMounted] = useState(false);
   const reduceMotion = useReducedMotion();
 
-  if (reduceMotion) {
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  // Server + first client paint must match (plain div, no motion styles).
+  if (!mounted || reduceMotion) {
     return <div className={className}>{children}</div>;
   }
 
